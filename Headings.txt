@@ -46,6 +46,8 @@ Multimedia tag:
 Paragraphs:
 	<p>tags are used to write paragraph statement on a web pages.They start with <p> tag and end with</p>tag.
 
+
+
 <br>tag is used to insert single line break and does not require closing tag.
 	Eg.<p>hello</p><br>
 
